@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Thư Mời Kỉ Yếu – Bản Lầy Có Banner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Comic Sans MS", "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #333;
+      text-align: center;
+    }
+
+    .card {
+      max-width: 750px;
+      margin: 50px auto;
+      background: #fff;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+      animation: pop 0.8s ease;
+    }
+
+    @keyframes pop {
+      from { transform: scale(0.85); opacity: 0; }
+      to   { transform: scale(1); opacity: 1; }
+    }
+
+    /* ===== BANNER ===== */
+    .banner {
+      position: relative;
+      width: 100%;
+      height: 220px;              /* chiều cao vừa phải */
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 25px;
+      background: #000;           /* nền để ảnh không bị lộ viền */
+    }
+
+    .banner img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;        /* QUAN TRỌNG: thu nhỏ ảnh khớp khung */
+      filter: brightness(90%);
+    }
+
+    .banner-text {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      background: rgba(0,0,0,0.35); /* phủ mờ để chữ rõ */
+      text-shadow: 0 4px 10px rgba(0,0,0,0.8);
+    }
+
+    .banner-text h1 {
+      font-size: 2.4em;
+      margin: 0;
+    }
+
+    .banner-text p {
+      font-size: 1.15em;
+      margin-top: 8px;
+    }
+
+    .bua {
+      background: #fff3cd;
+      border-radius: 14px;
+      padding: 15px;
+      margin: 25px 0;
+      font-size: 1.1em;
+    }
+
+    .info {
+      text-align: left;
+      max-width: 420px;
+      margin: 0 auto 25px;
+      font-size: 1.05em;
+    }
+
+    .info p {
+      margin: 10px 0;
+    }
+
+    input {
+      width: 80%;
+      padding: 12px;
+      border-radius: 12px;
+      border: 2px dashed #ff4d6d;
+      font-size: 1em;
+      text-align: center;
+      outline: none;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 14px 30px;
+      border: none;
+      border-radius: 999px;
+      font-size: 1.1em;
+      background: linear-gradient(135deg, #ff4d6d, #ff758f);
+      color: white;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1) rotate(-2deg);
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 0.9em;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+
+    <!-- BANNER -->
+    <div class="banner">
+      <img src="https://sf-static.upanhlaylink.com/img/image_2026012940ac3da512851c41889574f44fcd9afe.jpg" alt="Banner Kỉ Yếu">
+      <div class="banner-text">
+        <h1>📸 KỈ YẾU LỚP A4K14 📸</h1>
+        <p>Thanh xuân có hạn như chén trà – Lầy thì phải hết mình, uống mới biết ngoài đắng hậu vị ngọt </p>
+      </div>
+    </div>
+
+    <div class="bua">
+      ⚠️ Cảnh báo: Ai không đi sẽ bị nhớ tên suốt đời <br>
+      Ai đi thì… vẫn bị nhớ tên nhưng có ảnh đẹp 😎
+    </div>
+
+    <div class="info">
+      <p>📅 <b>Thời gian:</b> Ngày đẹp nhất đời học sinh (1/2/2026)</p>
+      <p>📍 <b>Địa điểm:</b> Nơi quen mà lên ảnh nhìn rất sang[THPT Bắc Thăng Long nơi đào tạo nhân tài =)))]</p>
+      <p>👕 <b>Trang phục:</b> Đẹp trai / xinh gái hết công suất </p>
+      <p>📷 <b>Yêu cầu:</b> Không ngủ gật, không chạy deadline</p>
+      <p>📳 <b>hotline:</b> 0398565595</p>
+    </div>
+
+    <h3>✍️ Xác nhận tham gia cho đỡ quê:</h3>
+    <input type="text" placeholder="Nhập tên bạn vô đây cho có mặt 😎">
+
+    <br>
+    <button onclick="alert('Đã ghi nhận! Không đi là có chuyện đó 😌')">
+      👉 Tui đi, nhớ chụp cho tui đẹp 👈
+    </button>
+
+    <footer>
+      © Kỉ yếu là phải vui – Không vui là chụp lại
+    </footer>
+
+  </div>
+
+</body>
+</html>
